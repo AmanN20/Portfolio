@@ -8,7 +8,11 @@ const initialData = {
     greeting: "Crafting Scalable Web Solutions",
     role: "with Java & React",
     subtitle: "A minimal, premium approach to full stack software development.",
-    profileImage: "https://images.unsplash.com/photo-1537511446984-935f663eb1f4?auto=format&fit=crop&q=80&w=400&h=400"
+    profileImage: "https://images.unsplash.com/photo-1537511446984-935f663eb1f4?auto=format&fit=crop&q=80&w=400&h=400",
+    linkedin: "https://linkedin.com",
+    github: "https://github.com",
+    resume: "",
+    email: "mailto:amannadaf887@gmail.com"
   },
   education: [
     { id: 1, title: 'B.Tech in Computer Science', institution: 'XYZ College', year: '2020 - 2024', desc: 'Studied algorithms, data structures, and software engineering.' },

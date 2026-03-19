@@ -213,10 +213,10 @@ const AdminDashboard = () => {
                   style={{ ...inputStyle, padding: '0.5rem' }} />
               </div>
             </div>
-            {[['greeting', 'Main Headline'], ['role', 'Sub Headline / Role'], ['subtitle', 'Description Subtitle']].map(([key, lbl]) => (
+            {[['greeting', 'Main Headline'], ['role', 'Sub Headline / Role'], ['subtitle', 'Description Subtitle'], ['linkedin', 'LinkedIn URL'], ['github', 'GitHub URL'], ['resume', 'Resume URL'], ['email', 'Email ID (e.g. mailto:my@email.com)']].map(([key, lbl]) => (
               <div key={key}>
                 <label style={labelStyle}>{lbl}</label>
-                <input type="text" value={editData.hero[key]}
+                <input type="text" value={editData.hero[key] || ''}
                   onChange={e => handleChange('hero', key, e.target.value)}
                   style={inputStyle}
                   onFocus={e => e.target.style.borderColor = D.accent}
