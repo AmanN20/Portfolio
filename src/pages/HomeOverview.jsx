@@ -3,7 +3,13 @@ import HeroSection from '../components/sections/HeroSection';
 import TechStackSection from '../components/sections/TechStackSection';
 
 const HomeOverview = () => {
-  const { data } = useData();
+  const { data, loading } = useData();
+
+  if (loading || !data) return (
+    <main className="min-h-screen pt-20 flex items-center justify-center">
+      <div className="animate-pulse text-lg" style={{ color: '#3b3a34' }}>Loading…</div>
+    </main>
+  );
 
   return (
     <main className="min-h-screen pt-20">

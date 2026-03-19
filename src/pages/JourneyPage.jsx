@@ -3,7 +3,13 @@ import JourneySection from '../components/sections/JourneySection';
 import EducationSection from '../components/sections/EducationSection';
 
 const JourneyPage = () => {
-  const { data } = useData();
+  const { data, loading } = useData();
+
+  if (loading || !data) return (
+    <main className="min-h-screen pt-32 flex items-center justify-center">
+      <div className="animate-pulse text-lg" style={{ color: '#3b3a34' }}>Loading…</div>
+    </main>
+  );
 
   return (
     <main className="min-h-screen pt-32 pb-32">
